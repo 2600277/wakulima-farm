@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wakulima Farm Tools Ltd.</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        h1 {
+            text-align: center;
+            color: #2c5f2d;
+        }
+        .logo {
+            display: block;
+            margin: 20px auto;
+        }
+        .equipment-list {
+            max-width: 700px;
+            margin: 30px auto;
+        }
+        li {
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .item-image {
+            width: 90px;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+        }
+        .brand-image {
+            width: 70px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        ul {
+            margin-left: 40px;
+        }
+        .services {
+            max-width: 600px;
+            margin: 30px auto;
+        }
+        .tractor-image {
+            display: block;
+            margin: 40px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Heading -->
+    <h1>Wakulima Farm Tools Ltd.</h1>
+
+    <!-- Company Logo -->
+    <img src="images/farm logo.jpg" 
+         width="150" 
+         height="150" 
+         alt="Wakulima Farm Tools Logo"
+         class="logo">
+
+    <!-- Ordered List with Images (Question 4 + 5) -->
+    <ol class="equipment-list">
+        <li>
+            <img src="images/tractor.jpg" alt="Tractor" class="item-image">
+            Tractor
+            <!-- Nested Brands with Images (Question 5) -->
+            <ul>
+                <li>
+                    <img src="images/Massey Ferguson.jpg" alt="Massey Ferguson" class="brand-image">
+                    Massey Ferguson
+                </li>
+                <li>
+                    <img src="images/John Deere.jpg" alt="John Deere" class="brand-image">
+                    John Deere
+                </li>
+                <li>
+                    <img src="images/New Holland.jpg" alt="New Holland" class="brand-image">
+                    New Holland
+                </li>
+            </ul>
+        </li>
+        <li>
+            <img src="images/plough.jpg" alt="Plough" class="item-image">
+            Plough
+        </li>
+        <li>
+            <img src="images/harrow.jpg" alt="Harrow" class="item-image">
+            Harrow
+        </li>
+        <li>
+            <img src="images/water pump.jpg" alt="Water Pump" class="item-image">
+            Water Pump
+        </li>
+        <li>
+            <img src="images/wheelbarrow.jpg" alt="Wheelbarrow" class="item-image">
+            Wheelbarrow
+        </li>
+    </ol>
+
+    <!-- Services -->
+    <h2 style="text-align: center; color: #2c5f2d;">Our Services</h2>
+    <ul class="services">
+        <li>Equipment Repair</li>
+        <li>Equipment Hire</li>
+        <li>Farm Consultation</li>
+        <li>Spare Parts Supply</li>
+    </ul>
+
+    <!-- Main Tractor Image -->
+    <img src="images/tractor.jpg" 
+         width="400" 
+         height="250" 
+         alt="Farm Tractor"
+         class="tractor-image">
+
+</body>
+</html>
